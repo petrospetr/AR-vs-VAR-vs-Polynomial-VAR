@@ -1,4 +1,3 @@
-# AR-vs-VAR-vs-Polynomial-VAR
 # Recursive Forecasting AR, VAR and Polynomial VAR
 
 This project compares the multi-step forecasting performance of three autoregressive models on a **coupled Hénon map system**:
@@ -13,7 +12,7 @@ This project compares the multi-step forecasting performance of three autoregres
 - **Training samples:** 512
 - **Maximum lag:** 5
 - **Forecast horizon:** 1–10 steps
-- **Independent runs:** 5
+- **Independent runs:** 20
 - **Estimation:** Ordinary Least Squares (OLS)
 
 Forecasts are generated recursively, using previous predictions as inputs. Performance is evaluated using **Normalized Root Mean Squared Error (NRMSE)**.
