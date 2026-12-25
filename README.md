@@ -1,10 +1,9 @@
 # Recursive Forecasting AR, VAR and Polynomial VAR
 
 This project compares the multi-step forecasting performance of three autoregressive models on a **coupled Hénon map system**:
-
-- **AR:** Linear autoregressive models fitted separately to each variable.
-- **VAR:** Linear models using lagged values of all variables.
-- **PolVAR:** Polynomial VAR models with terms up to degree 2.
+1. Linear autoregressive models fitted separately to each variable.
+2. Linear models using lagged values of all variables.
+3. Polynomial VAR models with terms up to degree 2.
 
 ## Experimental Setup
 
